@@ -1,0 +1,89 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/adept/pioneer3/protos/Pioneer3dx.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.5817090277548215 0.579064796371306 0.5712254971830286 2.1075313893379164
+  position -0.1436410793936986 0.43144953286644466 15.022283655060601
+}
+CardboardBox {
+  translation 1 3 0.3
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation 1 -3 0.3
+  name "cardboard box(1)"
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation -1 -3 0.3
+  name "cardboard box(2)"
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation -1 3 0.3
+  name "cardboard box(3)"
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation 3 0 0.3
+  name "cardboard box(4)"
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation -3 0 0.3
+  name "cardboard box(5)"
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation -2 2 0.3
+  name "cardboard box(6)"
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation -2 -2 0.3
+  name "cardboard box(7)"
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation 2 -2 0.3
+  name "cardboard box(8)"
+  size 0.6 0.6 2
+}
+CardboardBox {
+  translation 2 2 0.3
+  name "cardboard box(9)"
+  size 0.6 0.6 2
+}
+Pioneer3dx {
+  translation 0 0 0.0950263
+  controller "my_controller"
+  extensionSlot [
+    Display {
+      name "map_display"
+      width 400
+      height 400
+    }
+    Compass {
+    }
+    GPS {
+    }
+    Lidar {
+      translation 0 0 0.3
+    }
+  ]
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 7 7
+  wallHeight 1.5
+}
